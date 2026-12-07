@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: same-email-uses-official-move
+expected_outcome: |
+  Claude points the user to Anthropic's own account move for the same-email case and does not propose rebuilding chats one by one. It says what the official move leaves behind (scheduled tasks, custom skills, connectors) and offers to handle only those with the live-state handoff.

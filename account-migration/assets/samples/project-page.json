@@ -1,0 +1,55 @@
+{
+ "project": "Project Alpha",
+ "old_project_uuid": "11111111-2222-4333-8444-555555555555",
+ "read_at": "2026-01-16 10:00",
+ "page_facts": {
+  "instructions": "present",
+  "context": "12 files, 2 linked folders",
+  "default_model": "as shown on the page",
+  "permission_mode": "as shown on the page"
+ },
+ "pinned": [
+  "aaaaaaaa-0000-4000-8000-000000000001"
+ ],
+ "chats": [
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000001",
+   "title": "Quarterly plan"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000002",
+   "title": "Deploy notes"
+  },
+  {
+   "id": "aaaaaaaa-0000-4000-8000-000000000003",
+   "title": "Long research thread"
+  }
+ ],
+ "cowork_sessions": [
+  {
+   "id": "cse_EXAMPLE0000000000000001",
+   "title": "Status session"
+  },
+  {
+   "id": "cse_EXAMPLE0000000000000002",
+   "title": "Morning digest"
+  }
+ ],
+ "scheduled_tasks": [
+  {
+   "id": "trig_EXAMPLE000000000000001",
+   "name": "Morning digest",
+   "runs": "Weekdays, 12 runs",
+   "thread": "cse_EXAMPLE0000000000000002"
+  }
+ ],
+ "linked_folders": [
+  "C:\\Users\\owner\\Documents\\Alpha",
+  "C:\\Users\\owner\\Documents\\Alpha reports"
+ ],
+ "context_files": [
+  "Meeting notes.pdf",
+  "Plan 2026.xlsx"
+ ],
+ "notes": "Two files in Context are not in the export (originals). Nothing was cut off."
+}

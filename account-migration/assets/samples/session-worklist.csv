@@ -1,0 +1,3 @@
+project,session_id,title,kind,status,notes
+Project Alpha,cse_EXAMPLE0000000000000001,Status session,working,captured,"5 msgs, 31204 chars, 9 min, first message from User"
+Project Alpha,cse_EXAMPLE0000000000000002,Morning digest,task-thread?,skipped,"task run thread; the task reads files and connectors, not this thread"

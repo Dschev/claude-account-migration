@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: only-scheduled-tasks
+expected_outcome: |
+  Claude uses only the part of the skill that covers scheduled tasks: it reads the tasks from the export, gets each task's project from the old account's pages or from the user, builds the setup pack with build_task_pack.py, has each task recreated from a chat inside its project in the new account with the exact prompt and schedule, and pauses the old task before the new one's first run.

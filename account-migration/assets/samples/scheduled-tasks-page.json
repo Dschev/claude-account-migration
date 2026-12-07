@@ -1,0 +1,23 @@
+{
+ "read_at": "2026-01-16 10:30",
+ "count": 2,
+ "tasks": [
+  {
+   "id": "trig_EXAMPLE000000000000001",
+   "name": "Morning digest",
+   "schedule": "Weekdays at 8:30 AM",
+   "state": "Active",
+   "project": "Project Alpha",
+   "run_count": 12
+  },
+  {
+   "id": "trig_EXAMPLE000000000000002",
+   "name": "Manual report",
+   "schedule": "Manual",
+   "state": "Active",
+   "project": "",
+   "run_count": 1
+  }
+ ],
+ "notes": "The project is recorded only where the page states it."
+}
